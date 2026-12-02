@@ -1,6 +1,6 @@
 {
-  "name": "Tea Advent",
-  "short_name": "Tea Advent",
+  "name": "The Tea-r List",
+  "short_name": "Tea-r List",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#10231d",

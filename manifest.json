@@ -1,0 +1,11 @@
+{
+  "name": "Tea Advent",
+  "short_name": "Tea Advent",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#10231d",
+  "theme_color": "#10231d",
+  "icons": [
+    { "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
